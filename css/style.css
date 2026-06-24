@@ -13,7 +13,18 @@
 
 * { box-sizing: border-box; }
 
-body { color-scheme: dark; }
+body { color-scheme: dark; transition: background 0.2s, color 0.2s; }
+
+[data-theme="light"] {
+  --bg: #f5f1eb;
+  --ink: #1c2320;
+  --ink-soft: #3c403a;
+  --muted: #7a7e74;
+  --rule: #d5d0c8;
+  --accent: #2a5cd1;
+  --accent-soft: rgba(42, 92, 209, 0.1);
+  color-scheme: light;
+}
 
 html, body {
   margin: 0;
@@ -81,6 +92,33 @@ a:hover {
 .side a:hover {
   color: var(--accent);
   background: none;
+}
+
+/* Theme toggle */
+.theme-btn {
+  appearance: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: block;
+  text-align: right;
+  width: 100%;
+  margin-top: 1.5rem;
+  padding: 0.2rem 0;
+  color: var(--muted);
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.theme-btn:hover { color: var(--accent); }
+
+.theme-btn i {
+  transition: transform 0.3s ease, color 0.2s;
+  display: inline-block;
+}
+
+.theme-btn:hover i {
+  filter: drop-shadow(0 0 4px var(--accent));
 }
 
 /* Mobile menu */
@@ -314,6 +352,8 @@ ul.interests li i {
 .pub-links { margin: 0; font-size: 0.88rem; }
 .pub-links a { color: var(--accent); margin-right: 0.5rem; border-bottom: none; }
 .pub-links a:hover { background: var(--accent-soft); }
+
+.pub-footnote { font-size: 0.82rem; color: var(--muted); margin-top: 0.5rem; }
 
 /* Contact list */
 .contact-list {
