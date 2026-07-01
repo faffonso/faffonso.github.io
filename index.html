@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" />
   <link rel="stylesheet" href="css/style.css" />
-  <script>(function(){var t=localStorage.getItem('theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
+  <script>(function(){var t=localStorage.getItem('theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
 
@@ -79,6 +79,7 @@
       <section id="publications">
         <h2>Selected Publications</h2>
         <div class="pubs">
+          <p class="pub-footnote"><sup>*</sup> Equal contribution.</p>
           <div class="pub-row">
             <div class="pub-year">2026</div>
             <div class="pub-body">
@@ -155,8 +156,6 @@
               </p>
             </div>
           </div>
-
-          <p class="pub-footnote"><sup>*</sup> Equal contribution.</p>
         </div>
       </section>
 
@@ -197,7 +196,7 @@
       document.documentElement.setAttribute('data-theme', t);
       localStorage.setItem('theme', t);
     }
-    applyTheme(localStorage.getItem('theme') || 'dark');
+    applyTheme(localStorage.getItem('theme') || 'light');
     themeBtn.addEventListener('click', function() {
       var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       themeBtn.querySelector('i').style.transform = 'rotate(180deg)';

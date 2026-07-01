@@ -16,7 +16,7 @@
 body { color-scheme: dark; transition: background 0.2s, color 0.2s; }
 
 [data-theme="light"] {
-  --bg: #f5f1eb;
+  --bg: #ffffff;
   --ink: #1c2320;
   --ink-soft: #3c403a;
   --muted: #7a7e74;
