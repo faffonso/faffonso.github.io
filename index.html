@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" />
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/style.css?v=2" />
   <script>(function(){var t=localStorage.getItem('theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -23,6 +23,7 @@
       <nav>
         <ul>
           <li><a href="#about">About</a></li>
+          <li><a href="#news">News</a></li>
           <li><a href="#research">Research</a></li>
           <li><a href="#publications">Publications</a></li>
           <li><a href="#mentoring">Mentoring</a></li>
@@ -58,6 +59,16 @@
         </div>
       </section>
 
+      <section id="news">
+        <h2>News</h2>
+        <ul class="news">
+          <li><span class="news-date">2026</span><span><b>Outstanding Reviewer Award</b>, CoRL 2026.</span></li>
+          <li><span class="news-date">2026</span><span><b>Paper accepted</b> to the CoRL 2026 Workshop &ldquo;Do Robots Need World Models?&rdquo;</span></li>
+          <li><span class="news-date">2026</span><span><b>Paper accepted</b> to the CoRL 2026 Workshops on Contact-Rich Loco-Manipulation and Compositional Generalization (<a href="https://cts-moe.github.io/" target="_blank" rel="noopener">CTS-MoE</a>).</span></li>
+          <li><span class="news-date">2026</span><span><b>Best Presentation Award</b>, IROS 2026 Workshop on Industrial Applications for Robot Learning (<a href="https://hiveboard-bench.github.io/" target="_blank" rel="noopener">HiveBoard</a>).</span></li>
+        </ul>
+      </section>
+
       <section id="research">
         <h2>Research</h2>
         <p>
@@ -69,10 +80,10 @@
 
         <h3 class="subhead">Key Areas</h3>
         <ul class="interests">
-          <li><i class="fas fa-person-walking-arrow-right"></i><span>Loco-Manipulation &amp; Whole-Body Control</span></li>
-          <li><i class="fas fa-robot"></i><span>Model-Based RL and Sim-to-Real Transfer</span></li>
-          <li><i class="fas fa-brain"></i><span>Imitation Learning &amp; Policy Adaptation</span></li>
-          <li><i class="fas fa-eye"></i><span>Multi-Modal Vision-Language-Action Models</span></li>
+          <li><i class="fas fa-globe"></i><span>World Models &amp; Model-Based RL</span></li>
+          <li><i class="fas fa-person-walking-arrow-right"></i><span>Mobile &amp; Loco-Manipulation</span></li>
+          <li><i class="fas fa-shield-halved"></i><span>Adaptive Control &amp; Safe Learning</span></li>
+          <li><i class="fas fa-diagram-project"></i><span>Multi-Task RL &amp; Agentic AI</span></li>
         </ul>
       </section>
 
@@ -80,6 +91,22 @@
         <h2>Selected Publications</h2>
         <div class="pubs">
           <p class="pub-footnote"><sup>*</sup> Equal contribution.</p>
+          <div class="pub-row">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <p class="pub-title">Keeping Jerk in Check: Jointly Trained Perception-Gated Experts for Smooth Terrain Transitions</p>
+              <p class="pub-meta">
+                <span class="me">Francisco Affonso</span>, Matheus P. Angarola, Ana Luiza Mineiro, Aditya Potnis,
+                Marcelo Becker, Girish Chowdhary.
+              </p>
+              <p class="pub-venue">CoRL 2026 Workshops on Open Problems in Contact-Rich Loco-Manipulation and on Compositional Generalization for Real-World Robot Learning.</p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/abs/2606.19633" target="_blank" rel="noopener">[paper]</a>
+                <a href="https://cts-moe.github.io/" target="_blank" rel="noopener">[website]</a>
+              </p>
+            </div>
+          </div>
+
           <div class="pub-row">
             <div class="pub-year">2026</div>
             <div class="pub-body">
@@ -100,22 +127,6 @@
           <div class="pub-row">
             <div class="pub-year">2026</div>
             <div class="pub-body">
-              <p class="pub-title">CTS-MoE: Implicit Terrain Adaptation via Mixture-of-Experts for Perceptive Locomotion</p>
-              <p class="pub-meta">
-                <span class="me">Francisco Affonso</span>, Matheus P. Angarola, Ana Luiza Mineiro, Aditya Potnis,
-                Marcelo Becker, Girish Chowdhary.
-              </p>
-              <p class="pub-venue">Preprint.</p>
-              <p class="pub-links">
-                <a href="https://arxiv.org/abs/2606.19633" target="_blank" rel="noopener">[paper]</a>
-                <a href="https://cts-moe.github.io/" target="_blank" rel="noopener">[website]</a>
-              </p>
-            </div>
-          </div>
-
-          <div class="pub-row">
-            <div class="pub-year">2026</div>
-            <div class="pub-body">
               <p class="pub-title">Learning to Walk With Less: A Dyna-Style Approach to Quadrupedal Locomotion</p>
               <p class="pub-meta">
                 <span class="me">Francisco Affonso</span>, Felipe Tommaselli, João H. Aléssio, Vivian S. Medeiros,
@@ -124,6 +135,21 @@
               <p class="pub-venue">IEEE Access.</p>
               <p class="pub-links">
                 <a href="https://ieeexplore.ieee.org/abstract/document/11646519" target="_blank" rel="noopener">[paper]</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="pub-row">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <p class="pub-title">CATNAV: Cached Vision-Language Traversability for Efficient Zero-Shot Robot Navigation</p>
+              <p class="pub-meta">
+                Aditya Potnis, <span class="me">Francisco Affonso</span>, S. Gummadi, N. K. Uppalapati, Girish Chowdhary.
+              </p>
+              <p class="pub-venue">Preprint.</p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/abs/2603.22800" target="_blank" rel="noopener">[paper]</a>
+                <a href="https://adipotnis.github.io/catnav-website/" target="_blank" rel="noopener">[website]</a>
               </p>
             </div>
           </div>

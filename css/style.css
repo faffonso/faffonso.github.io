@@ -395,3 +395,29 @@ footer {
 }
 
 footer .updated { font-family: var(--mono); font-size: 0.78rem; }
+
+/* News */
+ul.news { list-style: none; margin: 0; padding: 0; }
+
+ul.news li {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: 1.25rem;
+  padding: 0.15rem 0;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+ul.news b { color: var(--ink); font-weight: 600; }
+
+.news-date {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--muted);
+  padding-top: 0.12rem;
+}
+
+@media (max-width: 520px) {
+  ul.news li { grid-template-columns: 1fr; gap: 0; }
+}
+
