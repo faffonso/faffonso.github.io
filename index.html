@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Francisco Affonso</title>
-  <meta name="description" content="Francisco Affonso — Ph.D. Student in Computer Science at UIUC, working on robotics, locomotion, and learning for outdoor environments." />
+  <meta name="description" content="Francisco Affonso — Ph.D. Student in Computer Science at UIUC, working on world models, adaptive control, and long-horizon safety for robots." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" />
-  <link rel="stylesheet" href="css/style.css?v=2" />
+  <link rel="stylesheet" href="css/style.css?v=3" />
   <script>(function(){var t=localStorage.getItem('theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
 </head>
 <body>
@@ -41,20 +41,19 @@
         <img src="images/portrait.JPG" alt="Francisco Affonso" class="avatar" />
         <div class="intro-text">
           <h1 class="name">Francisco Affonso</h1>
-          <p class="role">Ph.D. student at UIUC</p>
           <p class="bio">
-            I am a Ph.D. student in Computer Science at the University of Illinois Urbana-Champaign, advised by
-            <a href="https://ece.illinois.edu/about/directory/faculty/girishc">Prof. Girish Chowdhary</a>
-            in the <a href="http://daslab.illinois.edu/">Distributed Autonomous Systems Lab (DASLab)</a>.
-            Prior to UIUC I worked with
-            <a href="https://ppg-sem.eesc.usp.br/pub/membro-8479082398514293.html">Prof. Marcelo Becker</a>
-            at the University of São Paulo (USP).
+            I am a Computer Science Ph.D. student working on <span class="nowrap">robotics and AI</span> at the
+            <span class="nowrap">University of Illinois Urbana-Champaign (UIUC)</span>, advised by
+            <a class="nowrap" href="https://scholar.google.com/citations?user=pf2zAXkAAAAJ" target="_blank" rel="noopener">Prof. Girish Chowdhary</a>.
+            Previously, I worked with
+            <a class="nowrap" href="https://scholar.google.com/citations?user=c602uMcAAAAJ" target="_blank" rel="noopener">Prof. Marcelo Becker</a>
+            at the <span class="nowrap">University of São Paulo (USP)</span>.
           </p>
           <div class="socials">
-            <a href="media/FranciscoAffonso_CV.pdf" target="_blank" rel="noopener">CV</a>
-            <a href="https://scholar.google.com/citations?user=Gq5j1ZIAAAAJ&hl" target="_blank" rel="noopener">Scholar</a>
-            <a href="https://github.com/faffonso" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://x.com/faffonso2" target="_blank" rel="noopener">X</a>
+            <a href="https://scholar.google.com/citations?user=Gq5j1ZIAAAAJ&hl" target="_blank" rel="noopener"><i class="fab fa-google-scholar"></i>Scholar</a>
+            <a href="https://github.com/faffonso" target="_blank" rel="noopener"><i class="fab fa-github"></i>GitHub</a>
+            <a href="https://x.com/faffonso2" target="_blank" rel="noopener"><i class="fab fa-x-twitter"></i>Twitter / X</a>
+            <a href="media/FranciscoAffonso_CV.pdf" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i>CV</a>
           </div>
         </div>
       </section>
@@ -62,141 +61,130 @@
       <section id="news">
         <h2>News</h2>
         <ul class="news">
-          <li><span class="news-date">2026</span><span><b>Outstanding Reviewer Award</b>, CoRL 2026.</span></li>
-          <li><span class="news-date">2026</span><span><b>Paper accepted</b> to the CoRL 2026 Workshop &ldquo;Do Robots Need World Models?&rdquo;</span></li>
-          <li><span class="news-date">2026</span><span><b>Paper accepted</b> to the CoRL 2026 Workshops on Contact-Rich Loco-Manipulation and Compositional Generalization (<a href="https://cts-moe.github.io/" target="_blank" rel="noopener">CTS-MoE</a>).</span></li>
-          <li><span class="news-date">2026</span><span><b>Best Presentation Award</b>, IROS 2026 Workshop on Industrial Applications for Robot Learning (<a href="https://hiveboard-bench.github.io/" target="_blank" rel="noopener">HiveBoard</a>).</span></li>
+          <li><span class="news-date">Nov &middot; 2026</span><span><b>Presented two workshop papers</b> at CoRL 2026, including <a href="https://cts-moe.github.io/" target="_blank" rel="noopener">CTS-MoE</a>.</span></li>
+          <li><span class="news-date">Nov &middot; 2026</span><span><b>Outstanding Reviewer Award</b>, CoRL 2026.</span></li>
+          <li><span class="news-date">Sep &middot; 2026</span><span><b>Best Presentation Award</b>, IROS 2026 Workshop on Industrial Applications for Robot Learning (<a href="https://hiveboard-bench.github.io/" target="_blank" rel="noopener">HiveBoard</a>).</span></li>
         </ul>
       </section>
 
       <section id="research">
         <h2>Research</h2>
-        <p>
-          My research focuses on advanced robotic systems that learn, adapt, and act in complex,
-          changing wild environments. I currently work on loco-manipulation frameworks,
-          combining physics-based models with long-term reasoning for robust prediction and
-          execution, enabling robots to operate safely in unstructured and uncertain terrain.
+        <p class="lead">
+          My goal is to enable robots to <b>predict, adapt, and act reliably</b> as their tasks, dynamics, and
+          interactions change, focusing on legged robots and manipulators:
         </p>
 
-        <h3 class="subhead">Key Areas</h3>
-        <ul class="interests">
-          <li><i class="fas fa-globe"></i><span>World Models &amp; Model-Based RL</span></li>
-          <li><i class="fas fa-person-walking-arrow-right"></i><span>Mobile &amp; Loco-Manipulation</span></li>
-          <li><i class="fas fa-shield-halved"></i><span>Adaptive Control &amp; Safe Learning</span></li>
-          <li><i class="fas fa-diagram-project"></i><span>Multi-Task RL &amp; Agentic AI</span></li>
-        </ul>
+        <ol class="questions">
+          <li>How can robots learn <b>world-model representations</b> whose latent manifold has an energy (physical) structure for more reliable and robust planning?</li>
+          <li>How can robots <b>adapt at inference time</b>, using symbolic agents and predicted outcomes to steer and correct their behavior?</li>
+        </ol>
       </section>
 
       <section id="publications">
         <h2>Selected Publications</h2>
         <div class="pubs">
-          <p class="pub-footnote"><sup>*</sup> Equal contribution.</p>
-          <div class="pub-row">
-            <div class="pub-year">2026</div>
+
+          <article class="pub">
+            <div class="pub-badge"><span class="venue" title="CoRL 2026 Workshops on Open Problems in Contact-Rich Loco-Manipulation and on Compositional Generalization for Real-World Robot Learning">CoRL WS</span><span class="year">2026</span></div>
             <div class="pub-body">
-              <p class="pub-title">Keeping Jerk in Check: Jointly Trained Perception-Gated Experts for Smooth Terrain Transitions</p>
-              <p class="pub-meta">
+              <a class="pub-title" href="https://cts-moe.github.io/" target="_blank" rel="noopener">Keeping Jerk in Check: Jointly Trained Perception-Gated Experts for Smooth Terrain Transitions</a>
+              <p class="pub-authors">
                 <span class="me">Francisco Affonso</span>, Matheus P. Angarola, Ana Luiza Mineiro, Aditya Potnis,
-                Marcelo Becker, Girish Chowdhary.
+                Marcelo Becker, Girish Chowdhary
               </p>
-              <p class="pub-venue">CoRL 2026 Workshops on Open Problems in Contact-Rich Loco-Manipulation and on Compositional Generalization for Real-World Robot Learning.</p>
-              <p class="pub-links">
-                <a href="https://arxiv.org/abs/2606.19633" target="_blank" rel="noopener">[paper]</a>
-                <a href="https://cts-moe.github.io/" target="_blank" rel="noopener">[website]</a>
-              </p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2606.19633" target="_blank" rel="noopener">Paper</a>
+                <a href="https://cts-moe.github.io/" target="_blank" rel="noopener">Website</a>
+              </div>
             </div>
-          </div>
+          </article>
 
-          <div class="pub-row">
-            <div class="pub-year">2026</div>
+          <article class="pub">
+            <div class="pub-badge"><span class="venue" title="IEEE Robotics and Automation Letters">RA-L</span><span class="year">2026</span></div>
             <div class="pub-body">
-              <p class="pub-title">LeCropFollow: Latent Space Planning for Navigation in Unstructured Crop Fields</p>
-              <p class="pub-meta">
+              <a class="pub-title" href="https://felipe-tommaselli.github.io/lecropfollow" target="_blank" rel="noopener">LeCropFollow: Latent Space Planning for Navigation in Unstructured Crop Fields</a>
+              <p class="pub-authors">
                 Felipe Tommaselli, <span class="me">Francisco Affonso</span>, Arthur Pompeu, Gianluca Capezzuto,
-                Arun Narenthiran Sivakumar, Girish Chowdhary, Marcelo Becker.
+                Arun Narenthiran Sivakumar, Girish Chowdhary, Marcelo Becker
               </p>
-              <p class="pub-venue">IEEE Robotics and Automation Letters (RA-L).</p>
-              <p class="pub-links">
-                <a href="https://ieeexplore.ieee.org/abstract/document/11594425" target="_blank" rel="noopener">[paper]</a>
-                <a href="https://felipe-tommaselli.github.io/lecropfollow" target="_blank" rel="noopener">[website]</a>
-                <a href="https://github.com/Felipe-Tommaselli/lecropfollow" target="_blank" rel="noopener">[code]</a>
-              </p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2606.31941" target="_blank" rel="noopener">Paper</a>
+                <a href="https://felipe-tommaselli.github.io/lecropfollow" target="_blank" rel="noopener">Website</a>
+                <a href="https://github.com/Felipe-Tommaselli/lecropfollow" target="_blank" rel="noopener">Code</a>
+              </div>
             </div>
-          </div>
+          </article>
 
-          <div class="pub-row">
-            <div class="pub-year">2026</div>
+          <article class="pub">
+            <div class="pub-badge"><span class="venue" title="IEEE Access">IEEE Access</span><span class="year">2026</span></div>
             <div class="pub-body">
-              <p class="pub-title">Learning to Walk With Less: A Dyna-Style Approach to Quadrupedal Locomotion</p>
-              <p class="pub-meta">
+              <a class="pub-title" href="https://arxiv.org/abs/2509.06296" target="_blank" rel="noopener">Learning to Walk With Less: A Dyna-Style Approach to Quadrupedal Locomotion</a>
+              <p class="pub-authors">
                 <span class="me">Francisco Affonso</span>, Felipe Tommaselli, João H. Aléssio, Vivian S. Medeiros,
-                Mateus V. Gasparino, Girish Chowdhary, Marcelo Becker.
+                Mateus V. Gasparino, Girish Chowdhary, Marcelo Becker
               </p>
-              <p class="pub-venue">IEEE Access.</p>
-              <p class="pub-links">
-                <a href="https://ieeexplore.ieee.org/abstract/document/11646519" target="_blank" rel="noopener">[paper]</a>
-              </p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2509.06296" target="_blank" rel="noopener">Paper</a>
+              </div>
             </div>
-          </div>
+          </article>
 
-          <div class="pub-row">
-            <div class="pub-year">2026</div>
+          <article class="pub">
+            <div class="pub-badge"><span class="venue" title="Preprint">Preprint</span><span class="year">2026</span></div>
             <div class="pub-body">
-              <p class="pub-title">CATNAV: Cached Vision-Language Traversability for Efficient Zero-Shot Robot Navigation</p>
-              <p class="pub-meta">
-                Aditya Potnis, <span class="me">Francisco Affonso</span>, S. Gummadi, N. K. Uppalapati, Girish Chowdhary.
+              <a class="pub-title" href="https://adipotnis.github.io/catnav-website/" target="_blank" rel="noopener">CATNAV: Cached Vision-Language Traversability for Efficient Zero-Shot Robot Navigation</a>
+              <p class="pub-authors">
+                Aditya Potnis, <span class="me">Francisco Affonso</span>, S. Gummadi, N. K. Uppalapati, Girish Chowdhary
               </p>
-              <p class="pub-venue">Preprint.</p>
-              <p class="pub-links">
-                <a href="https://arxiv.org/abs/2603.22800" target="_blank" rel="noopener">[paper]</a>
-                <a href="https://adipotnis.github.io/catnav-website/" target="_blank" rel="noopener">[website]</a>
-              </p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2603.22800" target="_blank" rel="noopener">Paper</a>
+                <a href="https://adipotnis.github.io/catnav-website/" target="_blank" rel="noopener">Website</a>
+              </div>
             </div>
-          </div>
+          </article>
 
-          <div class="pub-row">
-            <div class="pub-year">2025</div>
+          <article class="pub">
+            <div class="pub-badge"><span class="venue" title="Journal of Intelligent &amp; Robotic Systems, 111(1):28">JIRS</span><span class="year">2025</span></div>
             <div class="pub-body">
-              <p class="pub-title">CROW: A Self-Supervised Crop Row Navigation Algorithm for Agricultural Fields</p>
-              <p class="pub-meta">
+              <a class="pub-title" href="https://link.springer.com/article/10.1007/s10846-025-02219-2" target="_blank" rel="noopener">CROW: A Self-Supervised Crop Row Navigation Algorithm for Agricultural Fields</a>
+              <p class="pub-authors">
                 <span class="me">Francisco Affonso</span><sup>*</sup>, Felipe Tommaselli<sup>*</sup>, Gianluca Capezzuto,
-                Mateus V. Gasparino, Girish Chowdhary, Marcelo Becker.
+                Mateus V. Gasparino, Girish Chowdhary, Marcelo Becker
               </p>
-              <p class="pub-venue">Journal of Intelligent &amp; Robotic Systems, 111(1):28.</p>
-              <p class="pub-links">
-                <a href="https://link.springer.com/article/10.1007/s10846-025-02219-2" target="_blank" rel="noopener">[paper]</a>
-                <a href="https://github.com/faffonso/crow" target="_blank" rel="noopener">[code]</a>
-              </p>
+              <div class="pub-links">
+                <a href="https://link.springer.com/article/10.1007/s10846-025-02219-2" target="_blank" rel="noopener">Paper</a>
+                <a href="https://github.com/faffonso/crow" target="_blank" rel="noopener">Code</a>
+              </div>
             </div>
-          </div>
+          </article>
 
-          <div class="pub-row">
-            <div class="pub-year">2025</div>
+          <article class="pub">
+            <div class="pub-badge"><span class="venue" title="IEEE International Conference on Advanced Robotics">ICAR</span><span class="year">2025</span></div>
             <div class="pub-body">
-              <p class="pub-title">Learning Terrain-Specialized Policies for Adaptive Locomotion in Challenging Environments</p>
-              <p class="pub-meta">
-                Matheus P. Angarola<sup>*</sup>, <span class="me">Francisco Affonso</span><sup>*</sup>, Marcelo Becker.
+              <a class="pub-title" href="https://arxiv.org/abs/2509.18608" target="_blank" rel="noopener">End-to-End Crop Row Navigation via LiDAR-Based Deep Reinforcement Learning</a>
+              <p class="pub-authors">
+                Ana Luiza Mineiro<sup>*</sup>, <span class="me">Francisco Affonso</span><sup>*</sup>, Marcelo Becker
               </p>
-              <p class="pub-venue">IEEE International Conference on Advanced Robotics (ICAR).</p>
-              <p class="pub-links">
-                <a href="https://arxiv.org/abs/2509.20635" target="_blank" rel="noopener">[paper]</a>
-              </p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2509.18608" target="_blank" rel="noopener">Paper</a>
+              </div>
             </div>
-          </div>
+          </article>
 
-          <div class="pub-row">
-            <div class="pub-year">2025</div>
+          <article class="pub">
+            <div class="pub-badge"><span class="venue" title="IEEE International Conference on Advanced Robotics">ICAR</span><span class="year">2025</span></div>
             <div class="pub-body">
-              <p class="pub-title">End-to-End Crop Row Navigation via LiDAR-Based Deep Reinforcement Learning</p>
-              <p class="pub-meta">
-                Ana Luiza Mineiro<sup>*</sup>, <span class="me">Francisco Affonso</span><sup>*</sup>, Marcelo Becker.
+              <a class="pub-title" href="https://arxiv.org/abs/2509.20635" target="_blank" rel="noopener">Learning Terrain-Specialized Policies for Adaptive Locomotion in Challenging Environments</a>
+              <p class="pub-authors">
+                Matheus P. Angarola<sup>*</sup>, <span class="me">Francisco Affonso</span><sup>*</sup>, Marcelo Becker
               </p>
-              <p class="pub-venue">IEEE International Conference on Advanced Robotics (ICAR).</p>
-              <p class="pub-links">
-                <a href="https://arxiv.org/pdf/2509.18608" target="_blank" rel="noopener">[paper]</a>
-              </p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2509.20635" target="_blank" rel="noopener">Paper</a>
+              </div>
             </div>
-          </div>
+          </article>
+
+          <p class="pub-footnote"><sup>*</sup> Equal contribution.</p>
         </div>
       </section>
 
